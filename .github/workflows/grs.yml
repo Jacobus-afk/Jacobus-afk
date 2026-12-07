@@ -77,24 +77,24 @@ jobs:
     name: Push
     needs: [generate-stats, generate-langs]
     steps:
-      - uses: actions/download-artifact@v4
+      - uses: actions/download-artifact@v8
         with:
           name: stats-github_dark
           path: grs
-      - uses: actions/download-artifact@v4
+      - uses: actions/download-artifact@v8
         with:
           name: stats-catppuccin_latte
           path: grs
-      - uses: actions/download-artifact@v4
+      - uses: actions/download-artifact@v8
         with:
           name: langs-github_dark
           path: grs
-      - uses: actions/download-artifact@v4
+      - uses: actions/download-artifact@v8
         with:
           name: langs-catppuccin_latte
           path: grs
       - name: Push
-        uses: crazy-max/ghaction-github-pages@v4
+        uses: crazy-max/ghaction-github-pages@v5
         with:
           target_branch: grs
           build_dir: grs
