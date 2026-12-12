@@ -51,7 +51,7 @@ jobs:
           token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Upload cards
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v6
         with:
           name: cards-${{ matrix.theme }}
           path: grs/*.svg
@@ -78,6 +78,8 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git fetch origin grs
+          git checkout -B grs origin/grs
           git add grs/*.svg
           git diff --cached --quiet && exit 0
           git commit -m "Update README cards"
