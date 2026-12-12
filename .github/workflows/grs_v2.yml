@@ -80,7 +80,8 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git fetch origin grs
           git checkout -B grs origin/grs
-          git add grs/*.svg
+          cp grs/*.svg .
+          git add *.svg
           git diff --cached --quiet && exit 0
           git commit -m "Update README cards"
           git push origin HEAD:grs
