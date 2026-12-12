@@ -41,7 +41,16 @@
   <img height=200 align="right" src="https://github.com/Jacobus-afk/Jacobus-afk/raw/grs/langs-catppuccin_latte.svg" />
 </picture>
 
----
+&nbsp;
+&nbsp;
+&nbsp;
+&nbsp;
+&nbsp;
+&nbsp;
+&nbsp;
+&nbsp;
+&nbsp;
+
 
 <div align="center">
   <br/>
