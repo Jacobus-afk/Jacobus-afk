@@ -43,15 +43,11 @@
 
 <div align="center">
   <br/>
-
-  <table align="center" border="0" frame="void" cellpadding="8" cellspacing="0">
-    <tr>
-      <td><img src="https://github.com/Jacobus-afk/Jacobus-afk/raw/grs/pin-gcp-tunneler-github_dark.svg" /></td>
-      <td><img src="https://github.com/Jacobus-afk/Jacobus-afk/raw/grs/pin-shell-zig-github_dark.svg" /></td>
-    </tr>
-    <tr>
-      <td><img src="https://github.com/Jacobus-afk/Jacobus-afk/raw/grs/pin-slack-deployment-app-github_dark.svg" /></td>
-      <td><img src="https://github.com/Jacobus-afk/Jacobus-afk/raw/grs/pin-advent-of-code-github_dark.svg" /></td>
-    </tr>
-  </table>
+  <img src="https://github.com/Jacobus-afk/Jacobus-afk/raw/grs/pin-gcp-tunneler-github_dark.svg" width="400" />
+  &nbsp;&nbsp;
+  <img src="https://github.com/Jacobus-afk/Jacobus-afk/raw/grs/pin-shell-zig-github_dark.svg" width="400" />
+  <br/><br/>
+  <img src="https://github.com/Jacobus-afk/Jacobus-afk/raw/grs/pin-slack-deployment-app-github_dark.svg" width="400" />
+  &nbsp;&nbsp;
+  <img src="https://github.com/Jacobus-afk/Jacobus-afk/raw/grs/pin-advent-of-code-github_dark.svg" width="400" />
 </div>
