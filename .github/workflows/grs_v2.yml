@@ -1,0 +1,59 @@
+name: Update README cards
+
+on:
+  schedule:
+    - cron: "0 0 * * *" # Runs once daily at midnight
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+jobs:
+  build:
+    strategy:
+      matrix:
+        theme: [catppuccin_latte, github_dark]
+        
+    runs-on: ubuntu-latest
+
+    permissions:
+      contents: write
+
+    steps:
+      - uses: actions/checkout@v6
+
+      - name: Generate stats card - ${{ matrix.theme }}
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: stats
+          options: username=${{ github.repository_owner }}&count_private=true&show=discussions_started,discussions_answered&theme=${{ matrix.theme }}&show_icons=true&rank_icon=github&hide_rank=true&hide_title=true&text_bold=false&hide_border=false&border_color=3d444d&bg_color=00000000
+          path: grs/stats-${{ matrix.theme }}.svg
+          # options: username=${{ github.repository_owner }}&show_icons=true
+          # path: profile/stats.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Generate top languages card - ${{ matrix.theme }}
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: top-langs
+          options: username=${{ github.repository_owner }}&show_icons=true&theme=${{ matrix.theme }}&hide_title=true&layout=compact&langs_count=8&hide_border=false&border_color=3d444d&bg_color=00000000
+          path: grs/langs-${{ matrix.theme }}.svg
+          # options: username=${{ github.repository_owner }}&layout=compact&langs_count=6
+          # path: profile/top-langs.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Generate pin card
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: pin
+          options: username=stats-organization&repo=github-readme-stats
+          path: grs/pin-stats-organization-github-readme-stats.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Commit cards
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add grs/*.svg
+          git commit -m "Update README cards" || exit 0
+          git push
