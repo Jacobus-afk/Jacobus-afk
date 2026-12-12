@@ -44,3 +44,5 @@
 ![Pinned](https://github.com/Jacobus-afk/Jacobus-afk/raw/grs/pin-gcp-tunneler-github_dark.svg)
 ![Pinned](https://github.com/Jacobus-afk/Jacobus-afk/raw/grs/pin-shell-zig-github_dark.svg)
 ![Pinned](https://github.com/Jacobus-afk/Jacobus-afk/raw/grs/pin-slack-deployment-app-github_dark.svg)
+![Pinned](https://github.com/Jacobus-afk/Jacobus-afk/raw/grs/pin-advent-of-code-github_dark.svg)
+
