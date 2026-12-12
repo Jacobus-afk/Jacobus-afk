@@ -46,10 +46,26 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: pin
-          options: username=stats-organization&repo=github-readme-stats&theme=${{ matrix.theme }}
-          path: grs/pin-stats-organization-github-readme-stats-${{ matrix.theme }}.svg
+          options: username=Jacobus-afk&repo=GCP-Tunneler&theme=${{ matrix.theme }}
+          path: grs/pin-gcp-tunneler-${{ matrix.theme }}.svg
           token: ${{ secrets.GITHUB_TOKEN }}
-
+          
+      - name: Generate pin card
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: pin
+          options: username=Jacobus-afk&repo=slack-deployment-app&theme=${{ matrix.theme }}
+          path: grs/pin-slack-deployment-app-${{ matrix.theme }}.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          
+      - name: Generate pin card
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: pin
+          options: username=Jacobus-afk&repo=codecrafters-shell-zig&theme=${{ matrix.theme }}
+          path: grs/pin-shell-zig-${{ matrix.theme }}.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          
       - name: Upload cards
         uses: actions/upload-artifact@v6
         with:
