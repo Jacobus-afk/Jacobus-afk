@@ -41,6 +41,8 @@
   <img height=200 align="right" src="https://github.com/Jacobus-afk/Jacobus-afk/raw/grs/langs-catppuccin_latte.svg" />
 </picture>
 
+---
+
 <div align="center">
   <br/>
   <img src="https://github.com/Jacobus-afk/Jacobus-afk/raw/grs/pin-gcp-tunneler-github_dark.svg" width="400" />
