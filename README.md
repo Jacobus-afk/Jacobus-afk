@@ -16,58 +16,32 @@
   <img height=200 align="right" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jacobus-afk&show_icons=true&theme=github_dark&hide_title=true&hide=javascript&layout=compact&langs_count=8&hide_border=false&border_color=3d444d&bg_color=00000000" />
 </a>
 -->
+<div align="center">
+  <picture>
+    <source
+      srcset="https://github.com/Jacobus-afk/Jacobus-afk/raw/grs/stats-github_dark.svg"
+      media="(prefers-color-scheme: dark)"
+    />
+    <source
+      srcset="https://github.com/Jacobus-afk/Jacobus-afk/raw/grs/stats-light.svg"
+      media="(prefers-color-scheme: light), (prefers-color-scheme: no-preference)"
+    />
+    <img height=200 align="left" src="https://github.com/Jacobus-afk/Jacobus-afk/raw/grs/stats-catppuccin_latte.svg" />
+  </picture>
+  
+  <picture>
+    <source
+      srcset="https://github.com/Jacobus-afk/Jacobus-afk/raw/grs/langs-github_dark.svg"
+      media="(prefers-color-scheme: dark)"
+    />
+    <source
+      srcset="https://github.com/Jacobus-afk/Jacobus-afk/raw/grs/langs-light.svg"
+      media="(prefers-color-scheme: light), (prefers-color-scheme: no-preference)"
+    />
+    <img height=200 align="right" src="https://github.com/Jacobus-afk/Jacobus-afk/raw/grs/langs-catppuccin_latte.svg" />
+  </picture>
+</div>
 
-<picture>
-  <source
-    srcset="https://github.com/Jacobus-afk/Jacobus-afk/raw/grs/stats-github_dark.svg"
-    media="(prefers-color-scheme: dark)"
-  />
-  <source
-    srcset="https://github.com/Jacobus-afk/Jacobus-afk/raw/grs/stats-light.svg"
-    media="(prefers-color-scheme: light), (prefers-color-scheme: no-preference)"
-  />
-  <img height=200 align="left" src="https://github.com/Jacobus-afk/Jacobus-afk/raw/grs/stats-catppuccin_latte.svg" />
-</picture>
-
-<picture>
-  <source
-    srcset="https://github.com/Jacobus-afk/Jacobus-afk/raw/grs/langs-github_dark.svg"
-    media="(prefers-color-scheme: dark)"
-  />
-  <source
-    srcset="https://github.com/Jacobus-afk/Jacobus-afk/raw/grs/langs-light.svg"
-    media="(prefers-color-scheme: light), (prefers-color-scheme: no-preference)"
-  />
-  <img height=200 align="right" src="https://github.com/Jacobus-afk/Jacobus-afk/raw/grs/langs-catppuccin_latte.svg" />
-</picture>
-
-&nbsp;
-&nbsp;
-&nbsp;
-&nbsp;
-&nbsp;
-&nbsp;
-&nbsp;
-&nbsp;
-&nbsp;
-&nbsp;
-&nbsp;
-&nbsp;
-&nbsp;
-&nbsp;
-&nbsp;
-&nbsp;
-&nbsp;
-&nbsp;
-&nbsp;
-&nbsp;
-&nbsp;
-&nbsp;
-&nbsp;
-&nbsp;
-&nbsp;
-&nbsp;
-&nbsp;
 
 <div align="center">
   <br/>
