@@ -45,7 +45,7 @@
 
 <div align="center">
   <br><br><br><br><br><br><br><br><br><br>
-  <a href="https://your-link-here">
+  <a href="https://github.com/Jacobus-afk/GCP-Tunneler">
     <img src="https://github.com/Jacobus-afk/Jacobus-afk/raw/grs/pin-gcp-tunneler-github_dark.svg" width="400" />
   </a>
   &nbsp;&nbsp;
@@ -53,11 +53,11 @@
     <img src="https://github.com/Jacobus-afk/Jacobus-afk/raw/grs/pin-shell-zig-github_dark.svg" width="400" />
   </a>
   <br/><br/>
-  <a href="https://your-link-here">
+  <a href="https://github.com/Jacobus-afk/slack-deployment-app">
     <img src="https://github.com/Jacobus-afk/Jacobus-afk/raw/grs/pin-slack-deployment-app-github_dark.svg" width="400" />
   </a>
   &nbsp;&nbsp;
-  <a href="https://your-link-here">
+  <a href="https://github.com/Jacobus-afk/Advent-of-code">
     <img src="https://github.com/Jacobus-afk/Jacobus-afk/raw/grs/pin-advent-of-code-github_dark.svg" width="400" />
   </a>
 </div>
