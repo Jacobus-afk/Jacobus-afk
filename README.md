@@ -45,11 +45,19 @@
 
 <div align="center">
   <br><br><br><br><br><br><br><br><br><br>
-  <img src="https://github.com/Jacobus-afk/Jacobus-afk/raw/grs/pin-gcp-tunneler-github_dark.svg" width="400" />
+  <a href="https://your-link-here">
+    <img src="https://github.com/Jacobus-afk/Jacobus-afk/raw/grs/pin-gcp-tunneler-github_dark.svg" width="400" />
+  </a>
   &nbsp;&nbsp;
-  <img src="https://github.com/Jacobus-afk/Jacobus-afk/raw/grs/pin-shell-zig-github_dark.svg" width="400" />
+  <a href="https://github.com/Jacobus-afk/codecrafters-shell-zig">
+    <img src="https://github.com/Jacobus-afk/Jacobus-afk/raw/grs/pin-shell-zig-github_dark.svg" width="400" />
+  </a>
   <br/><br/>
-  <img src="https://github.com/Jacobus-afk/Jacobus-afk/raw/grs/pin-slack-deployment-app-github_dark.svg" width="400" />
+  <a href="https://your-link-here">
+    <img src="https://github.com/Jacobus-afk/Jacobus-afk/raw/grs/pin-slack-deployment-app-github_dark.svg" width="400" />
+  </a>
   &nbsp;&nbsp;
-  <img src="https://github.com/Jacobus-afk/Jacobus-afk/raw/grs/pin-advent-of-code-github_dark.svg" width="400" />
+  <a href="https://your-link-here">
+    <img src="https://github.com/Jacobus-afk/Jacobus-afk/raw/grs/pin-advent-of-code-github_dark.svg" width="400" />
+  </a>
 </div>
